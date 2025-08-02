@@ -1,0 +1,42 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background: #2A7B9B;
+    height: 100vh;
+    margin: 20px;
+    padding: 20px;
+    color: rgb(245, 245, 245);
+    font-weight: bold;
+}
+h1 {
+    text-align: center;
+}
+#pergunta1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+button {
+    height: 50px;
+    border-radius: 15px;
+}
+.nomepergunta {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-large;
+}
+#pergunta2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+#pergunta3 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+.selecionado {
+background-color: #4CAF50;
+color: white;
+}
